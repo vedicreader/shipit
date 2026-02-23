@@ -1,0 +1,59 @@
+version = 1
+requires-python = ">=3.10"
+
+[[package]]
+name = "fastcore"
+version = "1.12.16"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/5a/17/426c8c8cad0d820cae92e6b624c274fdaa77f0570a4db4974fe5dbeb4a6b/fastcore-1.12.16.tar.gz", hash = "sha256:bc7223f47bc55d1aa056ac8aa3022f6eb468ee8e8334b57003ad6f3a27978953", size = 92534 }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f3/ff/8b3235c55313ef7c2a7dad00238d34c21139f52039ba2d0479a75ba22482/fastcore-1.12.16-py3-none-any.whl", hash = "sha256:83b1b9a121030eb8f2b5cd3c3c1b2a41a6bdebaf6789868ef73ca0ae14b55ab5", size = 96748 },
+]
+
+[[package]]
+name = "fastgit"
+version = "0.0.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/d8/48/dac2d579b809b7e48a8b478edd385f52298c9f4bb2d90428c166a110d290/fastgit-0.0.2.tar.gz", hash = "sha256:6771938e25ec9964e5361c664a368a4db1ceed4824ba6e24f1a21ff43b5f573c", size = 8799 }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a7/db/d3d9e790d8b2fe7e231d751176d546b08785139d0744ae13dddd781cc02d/fastgit-0.0.2-py3-none-any.whl", hash = "sha256:7af856cf0de545ccde1e3bdce11ec099b5074c75dff4ce2296d46e1db8674737", size = 7858 },
+]
+
+[[package]]
+name = "ghapi"
+version = "1.0.10"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "fastcore" },
+    { name = "packaging" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/97/b8/aa96c699dbdf99f1f9d2cceba7f75280d4ed3cfe873de2cb220fcde29567/ghapi-1.0.10.tar.gz", hash = "sha256:3a4d35e2da90a861c9b257f2ae509a8c103fd46ca5b3ed6bab8e72c9a519386c", size = 74732 }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f4/23/68c1fef6552274f5cecda56667c473bb1eefb62f385f4515df44546c3f50/ghapi-1.0.10-py3-none-any.whl", hash = "sha256:3feeda6b174dbe9320912956b0e0e2b306d85245ca9dd961fe8d3ea9b157d01d", size = 71542 },
+]
+
+[[package]]
+name = "packaging"
+version = "26.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/65/ee/299d360cdc32edc7d2cf530f3accf79c4fca01e96ffc950d8a52213bd8e4/packaging-26.0.tar.gz", hash = "sha256:00243ae351a257117b6a241061796684b084ed1c516a08c48a3f7e147a9d80b4", size = 143416 }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b7/b9/c538f279a4e237a006a2c98387d081e9eb060d203d8ed34467cc0f0b9b53/packaging-26.0-py3-none-any.whl", hash = "sha256:b36f1fef9334a5588b4166f8bcd26a14e521f2b55e6b9de3aaa80d3ff7a37529", size = 74366 },
+]
+
+[[package]]
+name = "shipit"
+version = "0.0.1"
+source = { editable = "." }
+dependencies = [
+    { name = "fastcore" },
+    { name = "fastgit" },
+    { name = "ghapi" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "fastcore", specifier = ">=1.12.16" },
+    { name = "fastgit", specifier = ">=0.0.2" },
+    { name = "ghapi", specifier = ">=1.0.10" },
+]

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shipitpy"
+dynamic = ["version"]
+description = "python project setup made easy"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "71293", email = "karthikrajgopal.laxminaarayanan@bain.com"}]
+keywords = ['nbdev']
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = [
+    "fastcore>=1.12.16",
+    "fastgit>=0.0.2",
+    "ghapi>=1.0.10",
+]
+
+[project.urls]
+Repository = "https://github.com/vedicreader/shipit"
+Documentation = "https://vedicreader.github.io/shipit/"
+
+[project.entry-points.nbdev]
+shipit = "shipit._modidx:d"
+
+[tool.setuptools.dynamic]
+version = {attr = "shipit.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["shipit"]
+
+[tool.nbdev]

@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "shipit"
+  site-url: "https://vedicreader.github.io/shipit"
+  description: "python project setup made easy"
+  repo-branch: main
+  repo-url: "https://github.com/vedicreader/shipit"
