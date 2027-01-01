@@ -25,13 +25,21 @@ dependencies = [
 Repository = "https://github.com/vedicreader/shipit"
 Documentation = "https://vedicreader.github.io/shipit/"
 
-[project.entry-points.nbdev]
-shipit = "shipit._modidx:d"
 
+[project.entry-points.fastship]
+shipit = "shipit._modidx:d"
 [tool.setuptools.dynamic]
 version = {attr = "shipit.__version__"}
 
 [tool.setuptools.packages.find]
 include = ["shipit"]
 
-[tool.nbdev]
+[tool.fastship]
+ship-path = "nbs"
+math = "dollars"
+title = "shipit"
+site-url = "https://vedicreader.github.io/shipit"
+description = "python project setup made easy"
+open-graph = true
+twitter-card = true
+toc = true
